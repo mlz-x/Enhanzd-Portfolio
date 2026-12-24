@@ -1,6 +1,8 @@
 # Enhanzd-Portfolio
 Public development showcase of my own Ecommerce business website.
 
+http://www.enhanzd.com/
+
 <div align="left">
 
 <h3>
