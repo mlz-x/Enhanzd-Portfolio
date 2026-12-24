@@ -1,5 +1,5 @@
-# enhanzd-portfolio
-Public development showcase of my own ecommerce business website.
+# Enhanzd-Portfolio
+Public development showcase of my own Ecommerce business website.
 
 <div align="left">
 
